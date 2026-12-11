@@ -8,9 +8,17 @@ npm install playwright          # solo la primera vez
 node brochure/generar.mjs       # genera JP-Security-SAS-Brochure.pdf
 ```
 
-Dos hojas A4, con el mismo contenido y la misma identidad que la landing:
-servicios, diferenciales, objetivos en actividad, equipo, proceso de trabajo
-y datos de contacto.
+Cuatro hojas A4, con la misma identidad que la landing:
+
+1. **Hojas 1 y 2 — brochure institucional.** Servicios, diferenciales,
+   objetivos en actividad, equipo, proceso de trabajo y datos de contacto.
+2. **Hojas 3 y 4 — propuesta: Protocolo de Seguridad, Barrio Los Cerezos.**
+   Control de accesos, control de salida y documentación de obreros, con las
+   mejoras que propone JP Security destacadas en cada punto.
+
+Las dos partes viven en el mismo archivo y salen en el mismo PDF. Si hiciera
+falta mandar solo el institucional, se borran las dos últimas `<section
+class="hoja">` y se regenera.
 
 Los datos de contacto salen del entorno, igual que en el sitio:
 
@@ -25,5 +33,5 @@ CONTACT_PHONE_DISPLAY="261 570 8516" node brochure/generar.mjs
 ```
 
 Para editarlo, abrí `brochure.html` en el navegador: se ve igual que el PDF.
-Si agregás contenido, revisá que siga entrando en dos hojas — el generador no
-lo recorta, simplemente saldría una tercera página.
+Si agregás contenido, revisá que cada hoja siga entrando en su página — el
+generador no lo recorta, simplemente saldría una página de más.

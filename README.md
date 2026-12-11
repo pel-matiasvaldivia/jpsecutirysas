@@ -100,9 +100,10 @@ IMAGE_WEB=jpsecurity-web:dev IMAGE_API=jpsecurity-api:dev HTTP_PORT=8080 docker 
 
 ## Brochure en PDF
 
-`brochure/JP-Security-SAS-Brochure.pdf` es el folleto de dos hojas A4 para
-mandar por correo o WhatsApp, con el mismo contenido que la landing. Se genera
-desde `brochure/brochure.html`; ver `brochure/README.md`.
+`brochure/JP-Security-SAS-Brochure.pdf` es el folleto A4 para mandar por correo
+o WhatsApp. Dos hojas institucionales con el mismo contenido que la landing, y
+dos hojas con la propuesta de Protocolo de Seguridad para el Barrio Los Cerezos.
+Se genera desde `brochure/brochure.html`; ver `brochure/README.md`.
 
 ## Cambiar el teléfono de contacto
 

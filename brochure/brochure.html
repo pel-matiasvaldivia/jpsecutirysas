@@ -2,13 +2,13 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<title>JP Security SAS — Brochure institucional</title>
+<title>JP Security SAS — Brochure institucional y propuesta</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ==========================================================
-   JP Security SAS — Brochure A4, 2 páginas
+   JP Security SAS — Brochure A4: 2 hojas institucionales + propuesta
    Misma paleta e identidad que el sitio.
    ========================================================== */
 :root{
@@ -230,6 +230,89 @@ h1,h2,h3,h4{ font-family:var(--h); margin:0; line-height:1.06; }
   border-top:1px solid var(--line); padding-top:2.5mm;
 }
 .pie-hoja strong{ color:var(--navy-800); font-family:var(--h); letter-spacing:.1em; }
+
+/* ==========================================================
+   Hojas 3 y 4 — Propuesta: Protocolo de Seguridad
+   ========================================================== */
+.cab-protocolo{
+  background:
+    radial-gradient(360px 220px at 86% 10%, rgba(45,78,138,.55), transparent 65%),
+    linear-gradient(160deg,var(--navy-800) 0%, var(--navy-900) 70%, #040a16 100%);
+  color:#fff; padding:8mm 13mm 7mm;
+  display:flex; gap:6mm; align-items:center;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+.cab-protocolo img{ width:20mm; height:auto; flex:none;
+  filter:drop-shadow(0 3px 10px rgba(0,0,0,.5)); }
+.cab-protocolo h1{ font-size:21pt; letter-spacing:.055em; text-transform:uppercase; }
+.cab-protocolo .bajada{
+  font-size:7pt; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--steel-300); margin-top:1.6mm;
+}
+
+.rotulo-doc{
+  background:var(--red); color:#fff; padding:2.6mm 13mm;
+  display:flex; justify-content:space-between; align-items:center;
+  font-family:var(--h); text-transform:uppercase; letter-spacing:.15em; font-size:8.2pt;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+
+.titulo-doc{ padding:8mm 13mm 0; }
+.titulo-doc h2{
+  font-size:23pt; text-transform:uppercase; letter-spacing:.03em; color:var(--navy-800);
+}
+.titulo-doc .linea{ width:28mm; height:2.5px; background:var(--red); margin:3mm 0 2.5mm; }
+.titulo-doc .sub{ font-size:9pt; color:var(--text-soft); margin:0; }
+
+.sistema{
+  margin:5mm 13mm 0; background:var(--paper);
+  border:1px solid var(--line); border-left:3px solid var(--navy-800);
+  border-radius:2.5mm; padding:3.4mm 4mm; font-size:9pt;
+}
+.sistema .rot{
+  font-family:var(--h); text-transform:uppercase; letter-spacing:.16em;
+  font-size:7.4pt; color:var(--text-soft); display:block; margin-bottom:1.2mm;
+}
+.sistema b{ color:var(--navy-800); font-weight:600; }
+
+.bloque + .bloque{ margin-top:6mm; }
+
+/* Hoja 4: los bloques se reparten en el alto libre sobre el pie de contacto */
+.cuerpo-4{
+  height:calc(297mm - 57mm);
+  display:flex; flex-direction:column; justify-content:space-between;
+}
+.cuerpo-4 .bloque + .bloque{ margin-top:0; }
+.encabezado-sec{
+  display:flex; align-items:center; gap:3mm;
+  border-bottom:1px solid var(--line); padding-bottom:1.8mm; margin-bottom:3mm;
+}
+.encabezado-sec .num{
+  width:7mm; height:7mm; flex:none; border-radius:1.5mm;
+  background:var(--navy-800); color:#fff;
+  font-family:var(--h); font-size:10.5pt; line-height:7mm; text-align:center;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+.encabezado-sec h3{
+  font-size:13pt; text-transform:uppercase; letter-spacing:.04em; color:var(--navy-800);
+}
+
+.clausula{ font-size:8.7pt; line-height:1.42; margin-bottom:2.3mm; }
+.clausula .n{
+  font-family:var(--h); font-size:9.6pt; font-weight:700;
+  color:var(--red); letter-spacing:.02em; margin-right:1.4mm;
+}
+.clausula b{ color:var(--navy-800); font-weight:600; }
+
+.propuesta{
+  background:#fdf5e3; border-left:3px solid var(--gold); border-radius:1.5mm;
+  padding:2.9mm 3.6mm; margin:3mm 0 3.4mm; font-size:8.5pt; line-height:1.4;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+.propuesta .rot{
+  font-family:var(--h); text-transform:uppercase; letter-spacing:.14em;
+  font-size:7.4pt; color:#8a6200; display:block; margin-bottom:1mm;
+}
 </style>
 </head>
 <body>
@@ -436,6 +519,223 @@ h1,h2,h3,h4{ font-family:var(--h); margin:0; line-height:1.06; }
   <footer class="contacto">
     <h2>Nuestro compromiso es su tranquilidad</h2>
     <p class="intro">Solicite una visita de relevamiento sin cargo en la provincia de Mendoza.</p>
+
+    <div class="datos">
+      <div class="dato">
+        <span class="rot">Teléfono / WhatsApp</span>
+        <span class="val">__CONTACT_PHONE_DISPLAY__</span>
+      </div>
+      <div class="dato">
+        <span class="rot">Correo</span>
+        <span class="val chico">__CONTACT_EMAIL__</span>
+      </div>
+      <div class="dato">
+        <span class="rot">Sitio web</span>
+        <span class="val chico">__CONTACT_WEB__</span>
+      </div>
+      <div class="dato">
+        <span class="rot">Atención</span>
+        <span class="val chico">24 horas · 7 días por semana</span>
+      </div>
+    </div>
+
+    <div class="cierre">
+      <span>JP Security SAS · Mendoza, Argentina</span>
+      <span class="dorado">Protegemos lo que más valoras</span>
+    </div>
+  </footer>
+</section>
+
+<!-- ================== HOJA 3 — PROPUESTA ================== -->
+<section class="hoja">
+
+  <header class="cab-protocolo">
+    <img src="../assets/logo.png" alt="Escudo de JP Security SAS">
+    <div>
+      <h1>JP Security S.A.S.</h1>
+      <div class="bajada">Seguridad privada · Control de accesos · Videovigilancia · Rondines</div>
+    </div>
+  </header>
+
+  <div class="rotulo-doc">
+    <span>Propuesta de servicio</span>
+    <span>Presentado por JP Security S.A.S.</span>
+  </div>
+
+  <div class="titulo-doc">
+    <h2>Protocolo de Seguridad<br>Barrio Los Cerezos</h2>
+    <div class="linea"></div>
+    <p class="sub">
+      Reglamento de control de accesos, egresos y documentación, con las mejoras
+      tecnológicas que JP Security S.A.S. propone incorporar en cada punto.
+    </p>
+  </div>
+
+  <div class="sistema">
+    <span class="rot">Sistema propuesto</span>
+    <b>APP + QR + Lector de patentes (LPR) + Cámaras inteligentes + Rondín con GPS</b>
+  </div>
+
+  <div class="cuerpo" style="padding:6mm 13mm 0;">
+
+    <div class="bloque">
+      <div class="encabezado-sec">
+        <div class="num">1</div>
+        <h3>Control de accesos</h3>
+      </div>
+
+      <p class="clausula"><span class="n">1.1</span>
+        La guardia de JP Security S.A.S. es responsable del control de ingreso y egreso
+        de personas, vehículos y bienes, según este reglamento y las decisiones de la
+        Administración del Barrio Los Cerezos.</p>
+
+      <p class="clausula"><span class="n">1.2</span>
+        <b>Identificación obligatoria:</b> nombre, DNI, patente, motivo de ingreso y
+        propietario que autoriza. Registro digital con foto de DNI y patente en la APP
+        del barrio.</p>
+
+      <p class="clausula"><span class="n">1.3</span>
+        <b>Propietarios y grupo familiar conviviente:</b> libre acceso con tag / QR /
+        patente registrada. La guardia solo pedirá identificación a personas no
+        reconocidas.</p>
+
+      <div class="propuesta">
+        <span class="rot">Propuesta JP Security</span>
+        Lector automático de patentes (LPR) en ingreso y egreso. Si la patente está en
+        lista blanca, la barrera abre sola y queda registro automático.
+      </div>
+
+      <p class="clausula"><span class="n">1.4</span>
+        <b>Proveedores y personal de servicio:</b> ingreso solo en horario permitido,
+        publicado en guardia y en la APP. Fuera de horario, solo con autorización
+        expresa de Administración por escrito en la APP.</p>
+
+      <p class="clausula"><span class="n">1.5</span>
+        <b>Visitas:</b> deben estar autorizadas previamente por el propietario en la APP.
+        Si llega sin autorización, la guardia llama al propietario. Sin autorización, no
+        ingresa. Queda registro digital.</p>
+
+      <p class="clausula"><span class="n">1.6</span>
+        El Barrio Los Cerezos se reserva el derecho de admisión y permanencia en espacios
+        comunes de toda persona ajena al barrio.</p>
+
+      <p class="clausula"><span class="n">1.7</span>
+        <b>Horarios de obra:</b> lunes a viernes de 8:30 a 18:00 hs; sábados de 8:30 a
+        13:00 hs. En época estival, hasta las 19:00 hs con autorización previa. No se
+        permiten ruidos molestos de 13:00 a 16:00 hs y después de las 21:00 hs. Feriados:
+        solo con autorización de Administración.</p>
+
+      <p class="clausula"><span class="n">1.8</span>
+        Los propietarios deben mantener actualizados en la APP: grupo familiar,
+        autorizados frecuentes, vehículos y personal doméstico.</p>
+
+      <p class="clausula"><span class="n">1.9</span>
+        <b>Visitantes ocasionales:</b> se genera un QR temporal con vencimiento (2, 4 u
+        8 hs). Al vencer, la guardia verifica si sigue dentro del barrio y avisa al
+        propietario.</p>
+
+      <p class="clausula"><span class="n">1.10</span>
+        <b>Deliveries / apps:</b> no ingresan al barrio. Se establece un punto de entrega
+        en guardia con locker / mesa identificada. Excepción: farmacia o emergencia, con
+        autorización.</p>
+    </div>
+
+  </div>
+
+  <div class="pie-hoja">
+    <span><strong>JP SECURITY SAS</strong> · Protocolo de Seguridad — Barrio Los Cerezos</span>
+    <span>__CONTACT_PHONE_DISPLAY__ · __CONTACT_EMAIL__</span>
+  </div>
+</section>
+
+<!-- ================== HOJA 4 — PROPUESTA ================== -->
+<section class="hoja">
+  <div class="cuerpo cuerpo-4" style="padding:13mm 13mm 6mm;">
+
+    <div class="bloque">
+      <div class="encabezado-sec">
+        <div class="num">2</div>
+        <h3>Control de salida</h3>
+      </div>
+
+      <p class="clausula"><span class="n">2.1</span>
+        La guardia de JP Security S.A.S. podrá realizar control visual de bolsos, mochilas
+        y baúl de vehículos de personal ajeno al barrio, siempre con respeto, sin contacto
+        físico y con presencia de cámara.</p>
+
+      <div class="propuesta">
+        <span class="rot">Propuesta JP Security</span>
+        Control con cámara en salida + declaración de herramientas. Cada obrero, al
+        ingresar, declara sus herramientas de valor con foto en la APP; al salir, se
+        compara.
+      </div>
+
+      <p class="clausula"><span class="n">2.2</span>
+        En caso de oposición al control, se avisa al propietario y a Administración. No se
+        retiene a la persona por la fuerza. Si hay sospecha de delito, se llama a la
+        policía y se deja constancia en video. No podrá reingresar hasta que
+        Administración resuelva.</p>
+
+      <p class="clausula"><span class="n">2.3</span>
+        Cada propietario es responsable de inventariar las máquinas y herramientas que sus
+        obreros podrán retirar, con fotos en la APP, firmado digitalmente.</p>
+
+      <p class="clausula"><span class="n">2.4</span>
+        <b>Egreso de materiales:</b> ningún material de obra, electrodoméstico o mueble
+        sale sin autorización digital del propietario. La guardia retiene y consulta.</p>
+    </div>
+
+    <div class="bloque">
+      <div class="encabezado-sec">
+        <div class="num">3</div>
+        <h3>Documentación de obreros y profesionales</h3>
+      </div>
+
+      <p class="clausula"><span class="n">3.1</span>
+        Para servicios mayores a 5 días: certificado de buena conducta vigente o
+        constancia de turno.</p>
+
+      <p class="clausula"><span class="n">3.2</span>
+        Seguro de Responsabilidad Civil mayor a $10.000.000, con cláusula de deslinde a
+        favor del Barrio Los Cerezos y cláusula de no repetición. Presentar DNI, seguro,
+        comprobante de pago y certificado.</p>
+
+      <div class="propuesta">
+        <span class="rot">Propuesta JP Security</span>
+        Carga única digital: el obrero sube todo una sola vez a la APP. Si vence el
+        seguro, el sistema lo bloquea automáticamente y avisa.
+      </div>
+
+      <p class="clausula"><span class="n">3.3</span>
+        <b>Credencial QR:</b> el obrero habilitado recibe una credencial QR con foto,
+        nombre, empresa y obra.</p>
+    </div>
+
+    <div class="bloque">
+      <div class="encabezado-sec">
+        <div class="num">4</div>
+        <h3>Lo que aporta JP Security S.A.S.</h3>
+      </div>
+      <div class="apoyo" style="margin-top:0;">
+        <span>Guardia con consignas escritas</span>
+        <span>APP del barrio para autorizaciones y registros</span>
+        <span>QR de visitas con vencimiento</span>
+        <span>Lector automático de patentes (LPR)</span>
+        <span>Cámaras inteligentes en accesos y perímetro</span>
+        <span>Rondín con GPS y reporte verificable</span>
+        <span>Control documental de obreros con alertas de vencimiento</span>
+        <span>Supervisión en terreno y auditoría interna</span>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="contacto">
+    <h2>Protocolo listo para implementar</h2>
+    <p class="intro">
+      Este protocolo se ajusta a las decisiones de la Administración del Barrio Los Cerezos
+      antes de su puesta en marcha.
+    </p>
 
     <div class="datos">
       <div class="dato">
