@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>JP Security SAS — Saludo de fin de año</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   JP Security SAS — Banner de fiestas para WhatsApp
+   1080 x 1350 px (vertical 4:5). Misma identidad que el sitio.
+   ========================================================== */
+:root{
+  --navy-900:#070f20;
+  --navy-800:#0b1730;
+  --navy-700:#112141;
+  --steel-300:#9fb0c9;
+  --steel-200:#c6d2e2;
+  --red:#c0202c;
+  --gold:#f0b429;
+  --h:'Barlow Condensed','Arial Narrow',sans-serif;
+  --b:'Inter',system-ui,sans-serif;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; background:#000; }
+
+.lienzo{
+  position:relative;
+  width:1080px; height:1350px;
+  overflow:hidden;
+  background-color:var(--navy-900);
+  background-image:
+    radial-gradient(620px 420px at 50% 6%,  rgba(60,100,175,.55), transparent 70%),
+    radial-gradient(720px 520px at 12% 96%, rgba(140,28,40,.45), transparent 70%),
+    linear-gradient(165deg, var(--navy-800) 0%, var(--navy-900) 55%, #03070f 100%);
+  font-family:var(--b);
+  color:#fff;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+
+/* Nieve / destellos (los dibuja el script) */
+#copos{ position:absolute; inset:0; }
+#copos i{ position:absolute; display:block; border-radius:50%; background:#fff; }
+
+/* Marco dorado */
+.marco{
+  position:absolute; inset:40px;
+  border:2px solid rgba(240,180,41,.42);
+  border-radius:18px;
+  pointer-events:none;
+}
+.marco::before,.marco::after{
+  content:""; position:absolute; width:74px; height:74px;
+  border:3px solid var(--gold); border-radius:6px;
+}
+.marco::before{ top:-3px; left:-3px; border-right:0; border-bottom:0; }
+.marco::after{ bottom:-3px; right:-3px; border-left:0; border-top:0; }
+
+.contenido{
+  position:absolute; inset:0;
+  display:flex; flex-direction:column; align-items:center;
+  text-align:center;
+  padding:104px 96px 92px;
+}
+
+/* ---------- Marca ---------- */
+.escudo{ width:232px; height:auto; filter:drop-shadow(0 14px 34px rgba(0,0,0,.65)); }
+
+.marca{ margin-top:26px; }
+.marca h1{
+  font-family:var(--h); font-size:56px; line-height:1;
+  letter-spacing:.055em; text-transform:uppercase; margin:0;
+}
+.marca .bajada{
+  font-size:16px; letter-spacing:.34em; text-transform:uppercase;
+  color:var(--steel-300); margin-top:14px;
+}
+.agen{ display:none; }
+body.con-agen .agen{
+  display:block;
+  font-family:var(--h); font-size:34px; line-height:1;
+  letter-spacing:.08em; text-transform:uppercase;
+  color:var(--gold); margin-top:14px;
+}
+
+.adorno{
+  display:flex; align-items:center; gap:16px;
+  margin:40px 0 0;
+}
+.adorno span{ width:86px; height:2px; background:linear-gradient(90deg,transparent,var(--gold)); }
+.adorno span:last-child{ background:linear-gradient(90deg,var(--gold),transparent); }
+.adorno b{ width:11px; height:11px; background:var(--red); transform:rotate(45deg); display:block; }
+
+/* ---------- Saludo ---------- */
+.saludo{
+  font-family:var(--h); font-weight:700;
+  font-size:124px; line-height:.98; letter-spacing:.015em;
+  text-transform:uppercase; margin:34px 0 0;
+  text-shadow:0 10px 40px rgba(0,0,0,.45);
+}
+.saludo em{ font-style:normal; color:var(--gold); display:block; }
+
+.mensaje{
+  font-size:25px; line-height:1.6; color:var(--steel-200);
+  max-width:760px; margin:34px 0 0; font-weight:400;
+}
+.mensaje b{ color:#fff; font-weight:600; }
+
+.anio{
+  margin-top:40px;
+  border:1.5px solid rgba(240,180,41,.55);
+  border-radius:999px;
+  padding:16px 42px;
+  font-family:var(--h); font-size:30px; letter-spacing:.17em;
+  text-transform:uppercase; color:var(--gold);
+  background:rgba(240,180,41,.07);
+}
+
+/* ---------- Pie ---------- */
+.pie{
+  margin-top:auto;
+  width:100%;
+  border-top:1px solid rgba(255,255,255,.16);
+  padding-top:30px;
+  display:flex; justify-content:center; gap:34px; align-items:center;
+  font-size:22px; color:var(--steel-200);
+}
+.pie .sep{ color:rgba(255,255,255,.3); }
+.claim{
+  margin-top:18px;
+  font-family:var(--h); font-size:21px; letter-spacing:.24em;
+  text-transform:uppercase; color:var(--gold);
+}
+</style>
+</head>
+<body>
+
+<div class="lienzo">
+  <div id="copos"></div>
+  <div class="marco"></div>
+
+  <div class="contenido">
+    <img class="escudo" src="../assets/logo.png" alt="Escudo de JP Security SAS">
+
+    <div class="marca">
+      <h1>JP Security S.A.S.</h1>
+      <div class="agen">&amp; Agen Security</div>
+      <div class="bajada">Seguridad privada · Mendoza</div>
+    </div>
+
+    <div class="adorno"><span></span><b></b><span></span></div>
+
+    <div class="saludo">¡Felices<em>Fiestas!</em></div>
+
+    <p class="mensaje">
+      Gracias por confiarnos aquello que más valoran.<br>
+      Que estas fiestas los encuentren <b>en paz y seguros</b>,
+      junto a su familia y su equipo de trabajo.
+    </p>
+
+    <div class="anio">Feliz Navidad y próspero __ANIO__</div>
+
+    <div class="pie">
+      <span>__CONTACT_PHONE_DISPLAY__</span>
+      <span class="sep">·</span>
+      <span>__CONTACT_WEB__</span>
+    </div>
+    <div class="claim">Protegemos lo que más valoras</div>
+  </div>
+</div>
+
+<script>
+/* Nieve y destellos, siempre iguales: random con semilla fija para que
+   el banner se regenere idéntico. */
+(function () {
+  var semilla = 20261222;
+  function aleatorio() {
+    semilla = (semilla * 1103515245 + 12345) % 2147483648;
+    return semilla / 2147483648;
+  }
+  var capa = document.getElementById('copos');
+  var html = '';
+  for (var i = 0; i < 90; i++) {
+    var x = aleatorio() * 1080;
+    var y = aleatorio() * 1350;
+    var d = 2 + aleatorio() * 6;
+    var o = 0.12 + aleatorio() * 0.5;
+    var brillo = d > 6 ? 'box-shadow:0 0 ' + (d * 2.5).toFixed(0) + 'px rgba(255,255,255,.7);' : '';
+    html += '<i style="left:' + x.toFixed(0) + 'px;top:' + y.toFixed(0) + 'px;' +
+            'width:' + d.toFixed(1) + 'px;height:' + d.toFixed(1) + 'px;' +
+            'opacity:' + o.toFixed(2) + ';' + brillo + '"></i>';
+  }
+  capa.innerHTML = html;
+})();
+</script>
+
+</body>
+</html>

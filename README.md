@@ -105,6 +105,12 @@ o WhatsApp. Dos hojas institucionales con el mismo contenido que la landing, y
 dos hojas con la propuesta de Protocolo de Seguridad para el Barrio Los Cerezos.
 Se genera desde `brochure/brochure.html`; ver `brochure/README.md`.
 
+## Banner de fiestas
+
+`banner/` tiene el saludo de fin de año para WhatsApp, en dos versiones
+(solo JP Security, y JP Security junto a Agen Security). Se genera desde
+`banner/banner.html`; ver `banner/README.md`.
+
 ## Cambiar el teléfono de contacto
 
 El número no está fijo en la imagen: el contenedor completa el sitio al
