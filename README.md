@@ -108,7 +108,7 @@ Se genera desde `brochure/brochure.html`; ver `brochure/README.md`.
 ## Banner de fiestas
 
 `banner/` tiene el saludo de fin de año para WhatsApp, en dos versiones
-(solo JP Security, y JP Security junto a Argen Security). Se genera desde
+(solo JP Security, JP Security junto a Agen Security, y Agen Security con su propia identidad). Se genera desde
 `banner/banner.html`; ver `banner/README.md`.
 
 ## Cambiar el teléfono de contacto

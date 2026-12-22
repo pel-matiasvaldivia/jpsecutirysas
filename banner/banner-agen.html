@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Agen Security — Saludo de fin de año</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   Agen Security — Banner de fiestas para WhatsApp
+   1080 x 1350 px (vertical 4:5). Paleta tomada del logotipo:
+   dorado sobre negro.
+   ========================================================== */
+:root{
+  --negro:#0a0806;
+  --negro-2:#17120b;
+  --dorado:#c8902f;
+  --dorado-claro:#f0c267;
+  --dorado-palido:#f7e2b4;
+  --h:'Barlow Condensed','Arial Narrow',sans-serif;
+  --b:'Inter',system-ui,sans-serif;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; background:#000; }
+
+.lienzo{
+  position:relative;
+  width:1080px; height:1350px;
+  overflow:hidden;
+  background-color:#120d07;
+  background-image:
+    radial-gradient(720px 520px at 50% 2%,  rgba(214,158,58,.5), transparent 72%),
+    radial-gradient(780px 580px at 12% 99%, rgba(200,144,47,.32), transparent 72%),
+    linear-gradient(165deg, #2e220f 0%, #1a1209 48%, #0a0704 100%);
+  font-family:var(--b);
+  color:#fff;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+
+/* Destellos dorados (los dibuja el script) */
+#copos{ position:absolute; inset:0; }
+#copos i{ position:absolute; display:block; border-radius:50%; background:#f3d79b; }
+
+/* Marco dorado */
+.marco{
+  position:absolute; inset:40px;
+  border:2px solid rgba(200,144,47,.5);
+  border-radius:18px;
+  pointer-events:none;
+}
+.marco::before,.marco::after{
+  content:""; position:absolute; width:74px; height:74px;
+  border:3px solid var(--dorado-claro); border-radius:6px;
+}
+.marco::before{ top:-3px; left:-3px; border-right:0; border-bottom:0; }
+.marco::after{ bottom:-3px; right:-3px; border-left:0; border-top:0; }
+
+.contenido{
+  position:absolute; inset:0;
+  display:flex; flex-direction:column; align-items:center;
+  text-align:center;
+  padding:100px 96px 92px;
+}
+
+/* ---------- Marca ---------- */
+.escudo{ width:296px; height:auto; filter:drop-shadow(0 14px 36px rgba(0,0,0,.8)); }
+
+.marca{ margin-top:20px; }
+.marca h1{
+  font-family:var(--h); font-size:62px; line-height:1;
+  letter-spacing:.14em; text-transform:uppercase; margin:0;
+  color:var(--dorado-claro);
+  text-shadow:0 4px 22px rgba(0,0,0,.6);
+}
+.marca .bajada{
+  font-size:19px; font-weight:600; letter-spacing:.3em; text-transform:uppercase;
+  color:var(--dorado-palido); margin-top:16px;
+  text-shadow:0 2px 10px rgba(0,0,0,.6);
+}
+
+.adorno{ display:flex; align-items:center; gap:16px; margin:38px 0 0; }
+.adorno span{ width:86px; height:2px; background:linear-gradient(90deg,transparent,var(--dorado-claro)); }
+.adorno span:last-child{ background:linear-gradient(90deg,var(--dorado-claro),transparent); }
+.adorno b{ width:11px; height:11px; background:var(--dorado); transform:rotate(45deg); display:block; }
+
+/* ---------- Saludo ---------- */
+.saludo{
+  font-family:var(--h); font-weight:700;
+  font-size:124px; line-height:.98; letter-spacing:.015em;
+  text-transform:uppercase; margin:32px 0 0;
+  text-shadow:0 10px 40px rgba(0,0,0,.6);
+}
+.saludo em{ font-style:normal; color:var(--dorado-claro); display:block; }
+
+.mensaje{
+  font-size:27px; line-height:1.58; color:#f6efe2;
+  max-width:780px; margin:32px 0 0; font-weight:500;
+  text-shadow:0 2px 12px rgba(0,0,0,.6);
+}
+.mensaje b{ color:#fff; font-weight:600; }
+
+.anio{
+  margin-top:38px;
+  border:1.5px solid rgba(240,194,103,.6);
+  border-radius:999px;
+  padding:16px 42px;
+  font-family:var(--h); font-size:32px; letter-spacing:.17em;
+  text-transform:uppercase; color:var(--dorado-claro);
+  background:rgba(200,144,47,.14);
+}
+
+/* ---------- Pie ---------- */
+.pie{
+  margin-top:auto;
+  width:100%;
+  border-top:1px solid rgba(240,194,103,.28);
+  padding-top:30px;
+  display:flex; justify-content:center; gap:34px; align-items:center;
+  font-size:26px; font-weight:600; color:#ffffff;
+  text-shadow:0 2px 10px rgba(0,0,0,.6);
+}
+.claim{
+  margin-top:18px;
+  font-family:var(--h); font-weight:700; font-size:24px; letter-spacing:.24em;
+  text-transform:uppercase; color:var(--dorado-claro);
+  text-shadow:0 2px 10px rgba(0,0,0,.6);
+}
+</style>
+</head>
+<body>
+
+<div class="lienzo">
+  <div id="copos"></div>
+  <div class="marco"></div>
+
+  <div class="contenido">
+    <img class="escudo" src="../assets/logo-agen.png" alt="Escudo de Agen Security">
+
+    <div class="marca">
+      <h1>Agen Security</h1>
+      <div class="bajada">Seguridad privada · Mendoza</div>
+    </div>
+
+    <div class="adorno"><span></span><b></b><span></span></div>
+
+    <div class="saludo">¡Felices<em>Fiestas!</em></div>
+
+    <p class="mensaje">
+      Gracias por confiarnos aquello que más valoran.<br>
+      Que estas fiestas los encuentren <b>en paz y seguros</b>,
+      junto a su familia y su equipo de trabajo.
+    </p>
+
+    <div class="anio">Feliz Navidad y próspero __ANIO__</div>
+
+    <div class="pie">
+      <span>__CONTACT_PHONE_AGEN__</span>
+    </div>
+    <div class="claim">Agen Security · Mendoza, Argentina</div>
+  </div>
+</div>
+
+<script>
+/* Destellos con semilla fija: el banner se regenera idéntico. */
+(function () {
+  var semilla = 20261222;
+  function aleatorio() {
+    semilla = (semilla * 1103515245 + 12345) % 2147483648;
+    return semilla / 2147483648;
+  }
+  var capa = document.getElementById('copos');
+  var html = '';
+  for (var i = 0; i < 90; i++) {
+    var x = aleatorio() * 1080;
+    var y = aleatorio() * 1350;
+    var d = 2 + aleatorio() * 6;
+    var o = 0.12 + aleatorio() * 0.5;
+    var brillo = d > 6 ? 'box-shadow:0 0 ' + (d * 2.5).toFixed(0) + 'px rgba(243,215,155,.7);' : '';
+    html += '<i style="left:' + x.toFixed(0) + 'px;top:' + y.toFixed(0) + 'px;' +
+            'width:' + d.toFixed(1) + 'px;height:' + d.toFixed(1) + 'px;' +
+            'opacity:' + o.toFixed(2) + ';' + brillo + '"></i>';
+  }
+  capa.innerHTML = html;
+})();
+</script>
+
+</body>
+</html>
