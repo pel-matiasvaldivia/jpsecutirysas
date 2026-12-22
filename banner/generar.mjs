@@ -14,7 +14,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const AQUI = dirname(fileURLToPath(import.meta.url));
 
 const DATOS = {
-  __CONTACT_PHONE_DISPLAY__: process.env.CONTACT_PHONE_DISPLAY || '261 696 2342',
+  __CONTACT_PHONE_DISPLAY__: process.env.CONTACT_PHONE_DISPLAY || '261 575 3964',
   __CONTACT_WEB__: process.env.CONTACT_WEB || 'jpsecuritysas.com.ar',
   __ANIO__: process.env.ANIO || String(new Date().getFullYear() + 1)
 };
@@ -39,16 +39,16 @@ try {
   await pagina.goto(pathToFileURL(temporal).href, { waitUntil: 'networkidle' });
   await pagina.evaluate(() => document.fonts.ready);
 
-  // Dos versiones: solo JP Security, y JP Security junto a Agen Security
+  // Dos versiones: solo JP Security, y JP Security junto a Argen Security
   const versiones = [
     ['JP-Security-SAS-Felices-Fiestas.png', false],
-    ['JP-Security-SAS-Agen-Security-Felices-Fiestas.png', true]
+    ['JP-Security-SAS-Argen-Security-Felices-Fiestas.png', true]
   ];
 
-  for (const [archivo, conAgen] of versiones) {
+  for (const [archivo, conArgen] of versiones) {
     await pagina.evaluate((v) => {
-      document.body.classList.toggle('con-agen', v);
-    }, conAgen);
+      document.body.classList.toggle('con-argen', v);
+    }, conArgen);
     await pagina.locator('.lienzo').screenshot({ path: join(AQUI, archivo) });
     console.log(`Banner generado: ${join(AQUI, archivo)}`);
   }

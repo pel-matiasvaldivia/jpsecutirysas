@@ -29,11 +29,11 @@ html,body{ margin:0; padding:0; background:#000; }
   position:relative;
   width:1080px; height:1350px;
   overflow:hidden;
-  background-color:var(--navy-900);
+  background-color:#13264a;
   background-image:
-    radial-gradient(620px 420px at 50% 6%,  rgba(60,100,175,.55), transparent 70%),
-    radial-gradient(720px 520px at 12% 96%, rgba(140,28,40,.45), transparent 70%),
-    linear-gradient(165deg, var(--navy-800) 0%, var(--navy-900) 55%, #03070f 100%);
+    radial-gradient(700px 480px at 50% 4%,  rgba(96,146,226,.62), transparent 72%),
+    radial-gradient(760px 560px at 10% 98%, rgba(186,44,58,.48), transparent 72%),
+    linear-gradient(165deg, #22406f 0%, #16294c 48%, #0c1830 100%);
   font-family:var(--b);
   color:#fff;
   -webkit-print-color-adjust:exact; print-color-adjust:exact;
@@ -73,15 +73,16 @@ html,body{ margin:0; padding:0; background:#000; }
   letter-spacing:.055em; text-transform:uppercase; margin:0;
 }
 .marca .bajada{
-  font-size:16px; letter-spacing:.34em; text-transform:uppercase;
-  color:var(--steel-300); margin-top:14px;
+  font-size:19px; font-weight:600; letter-spacing:.3em; text-transform:uppercase;
+  color:#e8eef9; margin-top:16px;
+  text-shadow:0 2px 10px rgba(0,0,0,.5);
 }
-.agen{ display:none; }
-body.con-agen .agen{
+.argen{ display:none; }
+body.con-argen .argen{
   display:block;
-  font-family:var(--h); font-size:34px; line-height:1;
+  font-family:var(--h); font-size:36px; line-height:1;
   letter-spacing:.08em; text-transform:uppercase;
-  color:var(--gold); margin-top:14px;
+  color:#ffcb4d; margin-top:16px;
 }
 
 .adorno{
@@ -102,8 +103,9 @@ body.con-agen .agen{
 .saludo em{ font-style:normal; color:var(--gold); display:block; }
 
 .mensaje{
-  font-size:25px; line-height:1.6; color:var(--steel-200);
-  max-width:760px; margin:34px 0 0; font-weight:400;
+  font-size:27px; line-height:1.58; color:#f1f5fb;
+  max-width:780px; margin:34px 0 0; font-weight:500;
+  text-shadow:0 2px 12px rgba(0,0,0,.45);
 }
 .mensaje b{ color:#fff; font-weight:600; }
 
@@ -112,9 +114,9 @@ body.con-agen .agen{
   border:1.5px solid rgba(240,180,41,.55);
   border-radius:999px;
   padding:16px 42px;
-  font-family:var(--h); font-size:30px; letter-spacing:.17em;
-  text-transform:uppercase; color:var(--gold);
-  background:rgba(240,180,41,.07);
+  font-family:var(--h); font-size:32px; letter-spacing:.17em;
+  text-transform:uppercase; color:#ffcb4d;
+  background:rgba(240,180,41,.12);
 }
 
 /* ---------- Pie ---------- */
@@ -124,13 +126,15 @@ body.con-agen .agen{
   border-top:1px solid rgba(255,255,255,.16);
   padding-top:30px;
   display:flex; justify-content:center; gap:34px; align-items:center;
-  font-size:22px; color:var(--steel-200);
+  font-size:26px; font-weight:600; color:#ffffff;
+  text-shadow:0 2px 10px rgba(0,0,0,.5);
 }
 .pie .sep{ color:rgba(255,255,255,.3); }
 .claim{
   margin-top:18px;
-  font-family:var(--h); font-size:21px; letter-spacing:.24em;
-  text-transform:uppercase; color:var(--gold);
+  font-family:var(--h); font-weight:700; font-size:24px; letter-spacing:.24em;
+  text-transform:uppercase; color:#ffcb4d;
+  text-shadow:0 2px 10px rgba(0,0,0,.5);
 }
 </style>
 </head>
@@ -145,7 +149,7 @@ body.con-agen .agen{
 
     <div class="marca">
       <h1>JP Security S.A.S.</h1>
-      <div class="agen">&amp; Agen Security</div>
+      <div class="argen">&amp; Argen Security</div>
       <div class="bajada">Seguridad privada · Mendoza</div>
     </div>
 

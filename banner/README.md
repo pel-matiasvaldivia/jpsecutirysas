@@ -14,13 +14,13 @@ entra en un chat de WhatsApp):
 | Archivo | Marca |
 |---|---|
 | `JP-Security-SAS-Felices-Fiestas.png` | Solo JP Security S.A.S. |
-| `JP-Security-SAS-Agen-Security-Felices-Fiestas.png` | JP Security S.A.S. & Agen Security |
+| `JP-Security-SAS-Argen-Security-Felices-Fiestas.png` | JP Security S.A.S. & Argen Security |
 
 Los datos salen del entorno:
 
 | Variable | Default |
 |---|---|
-| `CONTACT_PHONE_DISPLAY` | `261 696 2342` |
+| `CONTACT_PHONE_DISPLAY` | `261 575 3964` |
 | `CONTACT_WEB` | `jpsecuritysas.com.ar` |
 | `ANIO` | el año que viene |
 
